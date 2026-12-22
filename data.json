@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T03:53:51.741Z",
+  "updatedAt": "2026-12-22T06:56:30.034Z",
   "site": {
     "brand": "HellYell",
     "tagline": "Win 必装软件集合",
@@ -338,8 +338,8 @@
           "iconUrl": "",
           "links": [
             {
-              "label": "WinRAR 7.23",
-              "url": "https://iptvindex.lanzn.com/iAglh4hnfuaf",
+              "label": "WinRAR 7.30",
+              "url": "https://iptvindex.lanzn.com/isxyI4kh7ffe",
               "hint": "密码6666"
             },
             {
@@ -454,18 +454,13 @@
         },
         {
           "id": "must-8",
-          "name": "截图录屏",
+          "name": "极简截图",
           "desc": "",
           "icon": "📸",
           "iconUrl": "",
           "links": [
             {
-              "label": "FastStone Capture",
-              "url": "https://www.423down.com/660.html",
-              "hint": ""
-            },
-            {
-              "label": "截图极简SnapLite1.5",
+              "label": "SnapLite1.5",
               "url": "https://iptvindex.lanzn.com/i9FXl4kgndli",
               "hint": "密码6666"
             },
@@ -667,58 +662,26 @@
       "collapsed": false,
       "items": [
         {
-          "id": "fun-1",
-          "name": "视频播放",
+          "id": "g_fun-mxycfqti",
+          "name": "直播",
           "desc": "",
-          "icon": "🎬",
+          "icon": "🔗",
           "iconUrl": "",
           "links": [
             {
-              "label": "MPC-BE",
-              "url": "https://github.com/Aleksoid1978/MPC-BE/releases",
+              "label": "央视影音",
+              "url": "https://wxjyxlwmh.lanzouo.com/b00momfyji",
+              "hint": "密码 52pj"
+            },
+            {
+              "label": "观潮台",
+              "url": "https://dowjones.lanzouu.com/iYOwi3llv1qj",
               "hint": ""
             },
             {
-              "label": "PotPlayer",
-              "url": "https://potplayer.daum.net/?lang=zh_CN",
-              "hint": ""
-            },
-            {
-              "label": "完美解码",
-              "url": "https://www.ghxi.com/purecodec.html",
-              "hint": ""
-            }
-          ],
-          "command": "",
-          "commandLabel": "复制命令",
-          "note": ""
-        },
-        {
-          "id": "fun-2",
-          "name": "视频下载",
-          "desc": "",
-          "icon": "🎬",
-          "iconUrl": "",
-          "links": [
-            {
-              "label": "小天",
-              "url": "https://www.xtdowner.com/video/",
-              "hint": ""
-            },
-            {
-              "label": "cobalt",
-              "url": "https://cobalt.tools/",
-              "hint": ""
-            },
-            {
-              "label": "datatool",
-              "url": "https://www.datatool.vip/",
-              "hint": ""
-            },
-            {
-              "label": "插件",
-              "url": "https://github.com/yangwk/m3u8-downloader",
-              "hint": ""
+              "label": "LX TV",
+              "url": "https://iptvindex.lanzn.com/iFAWW4auluqh",
+              "hint": "密码 6666"
             }
           ],
           "command": "",
@@ -727,59 +690,20 @@
         },
         {
           "id": "fun-3",
-          "name": "央视影音",
+          "name": "点播",
           "desc": "",
           "icon": "📺",
           "iconUrl": "",
           "links": [
             {
-              "label": "下载",
-              "url": "https://wxjyxlwmh.lanzouo.com/b00momfyji",
-              "hint": "密码：52pj"
-            }
-          ],
-          "command": "",
-          "commandLabel": "复制命令",
-          "note": ""
-        },
-        {
-          "id": "fun-4",
-          "name": "观潮台2.0-直播聚合平台",
-          "desc": "",
-          "icon": "📺",
-          "iconUrl": "",
-          "links": [
-            {
-              "label": "下载",
-              "url": "https://dowjones.lanzouu.com/iYOwi3llv1qj",
-              "hint": ""
-            }
-          ],
-          "command": "",
-          "commandLabel": "复制命令",
-          "note": ""
-        },
-        {
-          "id": "fun-5",
-          "name": "雷电模拟器",
-          "desc": "",
-          "icon": "🪙",
-          "iconUrl": "",
-          "links": [
-            {
-              "label": "夸克",
-              "url": "https://pan.quark.cn/s/84e77d2ba9f3",
+              "label": "AinanPlayer",
+              "url": "https://github.com/Ainanya21/AinanPlayer",
               "hint": ""
             },
             {
-              "label": "123",
-              "url": "https://www.123pan.com/s/A6cA-5GAJh",
+              "label": "PandaTv",
+              "url": "https://github.com/7788dev/PandaTv",
               "hint": ""
-            },
-            {
-              "label": "百度",
-              "url": "https://pan.baidu.com/s/1dfFMaqC9kte4lw-tojCGCA?pwd=2023",
-              "hint": "密码：2023"
             }
           ],
           "command": "",
@@ -787,14 +711,29 @@
           "note": ""
         },
         {
-          "id": "fun-6",
-          "name": "VidHub视频播放器",
+          "id": "fun-1",
+          "name": "视频播放",
           "desc": "",
-          "icon": "🎥",
+          "icon": "🎬",
           "iconUrl": "",
           "links": [
             {
-              "label": "官网",
+              "label": "完美解码",
+              "url": "https://www.ghxi.com/purecodec.html",
+              "hint": ""
+            },
+            {
+              "label": "PotPlayer",
+              "url": "https://potplayer.daum.net/?lang=zh_CN",
+              "hint": ""
+            },
+            {
+              "label": "MPC-BE",
+              "url": "https://github.com/Aleksoid1978/MPC-BE/releases",
+              "hint": ""
+            },
+            {
+              "label": "VidHub",
               "url": "https://zh.okaapps.com/product/1659622164",
               "hint": ""
             }
@@ -804,37 +743,25 @@
           "note": ""
         },
         {
-          "id": "fun-7",
-          "name": "看看报纸",
-          "desc": "",
-          "icon": "📰",
-          "iconUrl": "",
-          "links": [
-            {
-              "label": "下载",
-              "url": "https://iptvindex.lanzn.com/ivZ3f3ktcauf",
-              "hint": ""
-            }
-          ],
-          "command": "",
-          "commandLabel": "复制命令",
-          "note": ""
-        },
-        {
           "id": "fun-8",
-          "name": "电子书",
+          "name": "阅读",
           "desc": "",
           "icon": "📚︎",
           "iconUrl": "",
           "links": [
             {
-              "label": "SaltyLeo",
+              "label": "SaltyLeo电子书",
               "url": "https://tstrs.me/",
               "hint": ""
             },
             {
-              "label": "八零",
+              "label": "八零电子书",
               "url": "https://txt80.cc/",
+              "hint": ""
+            },
+            {
+              "label": "看看报纸",
+              "url": "https://iptvindex.lanzn.com/ivZ3f3ktcauf",
               "hint": ""
             }
           ],
@@ -852,6 +779,11 @@
             {
               "label": "Poki宝玩",
               "url": "https://poki.com/zh",
+              "hint": ""
+            },
+            {
+              "label": "扑克",
+              "url": "https://wanpai.fun/zh-CN/",
               "hint": ""
             }
           ],
