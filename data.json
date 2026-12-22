@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T06:56:30.034Z",
+  "updatedAt": "2026-12-22T07:05:47.318Z",
   "site": {
     "brand": "HellYell",
     "tagline": "Win 必装软件集合",
@@ -160,14 +160,19 @@
               "hint": ""
             },
             {
-              "label": "Wub网盘",
+              "label": "Wub网盘下载",
               "url": "https://iptvindex.lanzn.com/iYzHI3ks6h5a",
               "hint": ""
             },
             {
-              "label": "52破解",
+              "label": "关闭自动更新",
               "url": "https://wwbcp.lanzoul.com/iBv96427yptc",
               "hint": ""
+            },
+            {
+              "label": "WUPT暂停更新",
+              "url": "https://iptvindex.lanzn.com/ijvCL4khblaj",
+              "hint": "密码 6666"
             }
           ],
           "command": "",
